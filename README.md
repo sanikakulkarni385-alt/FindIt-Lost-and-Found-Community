@@ -145,10 +145,31 @@ Major application workflows were manually tested, including authentication, item
 
 ## AI-Assisted Development
 
-AI tools were used during development for assistance with understanding code, debugging and improving implementation.
+### CodeZero Tasks and Development Evidence
 
-**Code0 Development Activities:** Add 3–5 genuine examples of tasks completed using the mandatory Code0 VS Code extension. For each, describe the task, how Code0 helped, what you independently verified, and the final result.
+The CodeZero VS Code extension was used during the development and verification of FindIt.
 
+1. **MERN Architecture Analysis**
+   - Used CodeZero to inspect the frontend, backend, API routes, database models and authentication flow.
+   - Reviewed the generated architecture explanation.
+
+2. **Frontend Entry-Point Investigation**
+   - Identified that `main.jsx` imported an incomplete `App.jsx`, while the complete interface existed in `App_backup.jsx`.
+   - Verified the relevant source files.
+
+3. **Project Quality and Security Assessment**
+   - Reviewed CodeZero findings about validation, authentication, error handling, CORS and production readiness.
+   - Used the findings to understand project limitations.
+
+4. **Frontend Entry-Point Correction**
+   - Updated `client/src/main.jsx` to import `App_backup.jsx`.
+   - Preserved the existing `App.jsx`.
+
+5. **Production Build Verification**
+   - Verified the frontend using `npm.cmd run build`.
+   - Vite successfully transformed 16 modules and generated production assets.
+
+CodeZero assisted with codebase understanding, issue investigation and implementation. I independently checked the source files and verified the final production build.
 ## Future Enhancements
 
 - Advanced matching and recommendation features
