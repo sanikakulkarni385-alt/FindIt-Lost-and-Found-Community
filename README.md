@@ -180,3 +180,21 @@ CodeZero assisted with codebase understanding, issue investigation and implement
 ---
 
 **Developed as a Software Developer Internship Assessment Project.**
+## Screenshots
+
+### FindIt Application
+
+![Dashboard](screenshots/01-dashboard.png)
+![Browse Items](screenshots/02-browse-items.png)
+![Report Item](screenshots/03-report-item.png)
+![Login](screenshots/04-login.png)
+![My Reports](screenshots/05-my-reports.png)
+![Claims](screenshots/06-claims.png)
+![Notifications](screenshots/07-notifications.png)
+![Admin Overview](screenshots/08-admin-overview.png)
+
+### CodeZero Development Evidence
+
+![CodeZero Task 1](screenshots/09-codezero-task-1.png)
+![CodeZero Task 2](screenshots/10-codezero-task-1.png.png)
+![CodeZero Completion](screenshots/11-codezero-task-1.png.png)
